@@ -162,6 +162,7 @@
     {/if}
   </p>
     <p class="license">text © {buildTime.getFullYear()} harrsoft alpha · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+    <p class="build-info">a working beta · things move and sometimes break</p>
   </footer>
 </div>
 
